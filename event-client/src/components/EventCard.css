@@ -1,0 +1,176 @@
+/* CARD */
+.event-card {
+  width: 280px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  transition: 0.3s;
+
+  /* ❌ REMOVE FIXED HEIGHT */
+  /* height: 420px; */
+
+  display: flex;
+  flex-direction: column;
+  min-height: 420px; /* ✅ flexible instead */
+}
+
+.event-card:hover {
+  transform: translateY(-8px);
+}
+
+/* IMAGE */
+.card-image {
+  position: relative;
+}
+
+.card-image img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* PRICE TAG */
+.price-tag {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: orange;
+  padding: 5px 10px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+/* CONTENT */
+.card-content {
+  padding: 15px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* TITLE */
+.card-content h3 {
+  margin-bottom: 6px;
+  color: #6a0dad;
+}
+
+/* DESCRIPTION */
+.desc {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 10px;
+
+  display: -webkit-box;
+  -webkit-line-clamp: 2; 
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* DETAILS */
+.details {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+/* SEATS */
+.seats {
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+/* BUTTON AREA */
+.card-actions {
+  margin-top: auto; /* 🔥 PUSHES BUTTONS DOWN */
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+/* BUTTONS */
+.book-btn {
+  flex: 1;
+  background: linear-gradient(45deg, purple, orange);
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.delete-btn {
+  flex: 1;
+  background: red;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* DISABLED */
+.book-btn:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+/* MODAL */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 9999;
+}
+
+.modal-box {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.modal-box input {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid orange;
+}
+
+/* MODAL BUTTONS */
+.modal-btns {
+  display: flex;
+  gap: 10px;
+}
+
+.confirm {
+  flex: 1;
+  background: green;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+.cancel {
+  flex: 1;
+  background: red;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}

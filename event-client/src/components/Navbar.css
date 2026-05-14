@@ -1,0 +1,45 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #e0b3fb;
+}
+
+.logo {
+  color: white;
+}
+
+.nav-links a {
+
+  margin: 0 15px;
+  text-decoration: none;
+  background: white;
+  padding: 8px 12px;
+  border-radius: 10px;
+  color: black;
+  
+}
+
+.nav-links a:hover {
+  background: orange;
+  color: white;
+  transform: scale(1.1);
+}
+
+.auth-buttons {
+  display: flex;
+  gap: 10px;
+  button {
+    
+    margin-left: 10px;
+    padding: 8px 12px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+  }
+}
+
+.signup {
+  background: orange;
+}
